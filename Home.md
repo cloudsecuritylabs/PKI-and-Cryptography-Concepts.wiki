@@ -15,3 +15,6 @@
 
 # Diffusion and Confusion!
 https://www.geeksforgeeks.org/difference-between-confusion-and-diffusion/
+
+# Wireless security
+https://www.netspotapp.com/blog/wifi-security/wifi-encryption-and-security.html
