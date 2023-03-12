@@ -18,7 +18,7 @@ https://www.geeksforgeeks.org/difference-between-confusion-and-diffusion/
 
 # Wireless security
 https://www.netspotapp.com/blog/wifi-security/wifi-encryption-and-security.html
-Wired Equivalent Privacy (WEP)
-Wi-Fi Protected Access (WPA)
-WPA2
-WPA3
+* Wired Equivalent Privacy (WEP)
+* Wi-Fi Protected Access (WPA)
+* WPA2
+* WPA3
